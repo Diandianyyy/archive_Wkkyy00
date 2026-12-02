@@ -7738,6 +7738,24 @@ Author: JKClub
 Icon: https://repo.susubaby.cn/icons/ojbkclub.png
 
 Package: com.jkclub.app
+Architecture: iphoneos-arm64
+Version: 1.0.5
+Section: Utilities
+Maintainer: JKClub
+Installed-Size: 2260
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.jkclub.app_1.0.5_iphoneos-arm64_047755de3bf1bc5349cc15fbeb5997177e8b49a90d052b79c8b5f8037a647f7d.deb
+Size: 1174254
+MD5sum: a168c3808aae87e9db2e4bb5439bbe99
+SHA1: 360a9483ae47bdf3f13a803481bab5b02cdd5ec4
+SHA256: 047755de3bf1bc5349cc15fbeb5997177e8b49a90d052b79c8b5f8037a647f7d
+SHA512: c3f7cd2637a3fa6df1742f4292f23f4ebc1fbc41ac6c3f0dd9238e38d9af1fe0aa76a79128ae99c762e4c24eb51963a56222b8538acb03f8015fe46ddd943ddb
+Description: Private device-bound package library for iOS 15 and later.
+Name: JKClub
+Author: JKClub
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+
+Package: com.jkclub.app
 Architecture: iphoneos-arm64e
 Version: 1.0.3
 Section: Utilities
@@ -7750,6 +7768,24 @@ MD5sum: 89849a8f5ca43b6bac1248d5873967c1
 SHA1: adb6520406d8781c5b1bd5dfd2f3b8e60ce4d09a
 SHA256: f7f3d060bc97aab0e5e26e3fb01e7a01ae8718e6f830aadd1821d7284e1d4f37
 SHA512: 1823e191fb206047f77ac5a66d10486cc30264a3e4ebbb9a134543230c29a133c82b4ee18384e9f7ea6e47c118904a5b9be7145089e20f07e4c76fb27c862306
+Description: Private device-bound package library for iOS 15 and later.
+Name: JKClub
+Author: JKClub
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+
+Package: com.jkclub.app
+Architecture: iphoneos-arm64e
+Version: 1.0.5
+Section: Utilities
+Maintainer: JKClub
+Installed-Size: 2260
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.jkclub.app_1.0.5_iphoneos-arm64e_a8f9c9686923fc9345744917c0f948a0ed222b6ce532e27d61b146f5cb90981f.deb
+Size: 1173042
+MD5sum: 53e16be2f8b135c12f1626571d632f95
+SHA1: db09c4c3ad7811115d5b285806fbf24ec5952fbe
+SHA256: a8f9c9686923fc9345744917c0f948a0ed222b6ce532e27d61b146f5cb90981f
+SHA512: 0070ed56785493116feab64148f27b135a979ca0a12859322297a8bf47d67880ba7429f488405fb874128eb8bd40dca4b8e9947bca6630fab63f70cf349c14c8
 Description: Private device-bound package library for iOS 15 and later.
 Name: JKClub
 Author: JKClub
