@@ -7756,6 +7756,42 @@ Author: JKClub
 Icon: https://repo.susubaby.cn/icons/ojbkclub.png
 
 Package: com.jkclub.app
+Architecture: iphoneos-arm64
+Version: 1.0.6
+Section: Utilities
+Maintainer: JKClub
+Installed-Size: 2372
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.jkclub.app_1.0.6_iphoneos-arm64_61a375f2516a283f43a4cc1d8588b4b4daa2f51ae13717d89be53f449245af6c.deb
+Size: 1188756
+MD5sum: 934ea14da7927edd9087ccb65f0f42dd
+SHA1: 5f442e4ef90144e3733ff8fbbbe1832b93c272ae
+SHA256: 61a375f2516a283f43a4cc1d8588b4b4daa2f51ae13717d89be53f449245af6c
+SHA512: 5d262dfbc408fdcbfebd640137af35ca8254ae72b4b2b01f23fccf36eaae1f05ab1b2d8f6aaa4419706d45659c4e77dd6990b095c9e54b5044dbe5d6d9e63c10
+Description: Private device-bound package library for iOS 15 and later.
+Name: JKClub
+Author: JKClub
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+
+Package: com.jkclub.app
+Architecture: iphoneos-arm64
+Version: 1.0.7
+Section: Utilities
+Maintainer: JKClub
+Installed-Size: 2372
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.jkclub.app_1.0.7_iphoneos-arm64_d486370aa6fc1cf03d903e03defd27276dc639662192391edb433c25c05e9e0c.deb
+Size: 1188462
+MD5sum: 9b0293fef796d063f59f2690e74e4c2a
+SHA1: 5a48b5d9c3104383b5c36e43068cf16fd0bd80c4
+SHA256: d486370aa6fc1cf03d903e03defd27276dc639662192391edb433c25c05e9e0c
+SHA512: d13d4cd9a040d5f426b07e22c597454af0b50e2f5eca00f123c2ede7ce927ff0cb8aa453d4460ac14efc9f9790a04ec039395397aaa828e1e5a1d751ec62d693
+Description: Private device-bound package library for iOS 15 and later.
+Name: JKClub
+Author: JKClub
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+
+Package: com.jkclub.app
 Architecture: iphoneos-arm64e
 Version: 1.0.3
 Section: Utilities
@@ -7786,6 +7822,42 @@ MD5sum: 53e16be2f8b135c12f1626571d632f95
 SHA1: db09c4c3ad7811115d5b285806fbf24ec5952fbe
 SHA256: a8f9c9686923fc9345744917c0f948a0ed222b6ce532e27d61b146f5cb90981f
 SHA512: 0070ed56785493116feab64148f27b135a979ca0a12859322297a8bf47d67880ba7429f488405fb874128eb8bd40dca4b8e9947bca6630fab63f70cf349c14c8
+Description: Private device-bound package library for iOS 15 and later.
+Name: JKClub
+Author: JKClub
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+
+Package: com.jkclub.app
+Architecture: iphoneos-arm64e
+Version: 1.0.6
+Section: Utilities
+Maintainer: JKClub
+Installed-Size: 2372
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.jkclub.app_1.0.6_iphoneos-arm64e_5d4ee66005e666aa3d141f0d43b89758d314afa570ccbba997268234f41a71e0.deb
+Size: 1188858
+MD5sum: e25d018c01675d39ead119ad9115972a
+SHA1: 06223fe90177aed8ceeec98f98dcb4fd713c2239
+SHA256: 5d4ee66005e666aa3d141f0d43b89758d314afa570ccbba997268234f41a71e0
+SHA512: 574e9d9eac5d4744d3e1f9b4f4438b65c56e9b644a02470426125752d300c485e45ebc494fff4e110bac648ef4499a766618088a38d01b2e40160014a1e6bbe4
+Description: Private device-bound package library for iOS 15 and later.
+Name: JKClub
+Author: JKClub
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+
+Package: com.jkclub.app
+Architecture: iphoneos-arm64e
+Version: 1.0.7
+Section: Utilities
+Maintainer: JKClub
+Installed-Size: 2372
+Depends: firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.jkclub.app_1.0.7_iphoneos-arm64e_22ffc67a0f48fb58734117346f2eb4cbbdff86df5ff27190491878fda9efc8a5.deb
+Size: 1188958
+MD5sum: 8bb1e623484cdd161531b7d5de42e149
+SHA1: 588b0be0e267041226083fa2ab04bb603560790c
+SHA256: 22ffc67a0f48fb58734117346f2eb4cbbdff86df5ff27190491878fda9efc8a5
+SHA512: 8cf582d1201a10f031a068e4470a6faa1ab8fa4d48a5c7a5147fa1459a818dbabfc81a9f474907e1515ca1762a3b6160ffc2d5fee3628e6726bf3de066518416
 Description: Private device-bound package library for iOS 15 and later.
 Name: JKClub
 Author: JKClub
