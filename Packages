@@ -12420,6 +12420,24 @@ Name: AAAAAA插件配置说明（必看）
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
+Package: com.wkk.aaaaaaaaaa0000
+Architecture: iphoneos-arm64
+Version: 1.0-1
+Section: 插件配置
+Maintainer: wkk
+Depends: sudo
+Filename: debs/iphoneos-arm64/com.wkk.aaaaaaaaaa0000_1.0-1_iphoneos-arm64_4331ae98fb4851545b7fd9f3dc5e481806bf4950ffa1cbb6f6b246571c788c4a.deb
+Size: 904
+MD5sum: 69b7e5e46efcaa55022767779d1c8cb7
+SHA1: cffa02fd37ad286f681831bc43ad567431cd1fe3
+SHA256: 4331ae98fb4851545b7fd9f3dc5e481806bf4950ffa1cbb6f6b246571c788c4a
+SHA512: 10e7027ca3742ec2a199b12e346de421f571f8bb52122dcc63b2634abeb300479fb7c2b00b73082109ae65af967fce02526d8221cebc3c1c377863bc0c6190ed
+Description: 别满世界找破解版啦。
+Tag: cydia::commercial
+Name: 免费了之前的几个插件
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
 Package: com.wkk.actionbarreborn
 Architecture: iphoneos-arm64
 Version: 1.0-1
@@ -15482,6 +15500,42 @@ SHA256: 97a9f97fc09e00cd93c2f6c7449adc2dbf3297bc135b6627b4d682c0c9f3eb79
 SHA512: 8f33c3a8d0ab47e346ae31f6aea08efbcd45abbd624b118dca47b28a25b01dd8b4dd2e9b87b6e54eef91a28539ee99ca658e19b556d330ce42273487148c27cc
 Description: 在键盘底部添加快捷按钮/App，已汉化。
 Name: KBApp
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.copylogx
+Architecture: iphoneos-arm64
+Version: 1.2-3
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 1732
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64/com.wkk.copylogx_1.2-3_iphoneos-arm64_17634c76019c1f59b04db22e4133fed6eaf3077b5e75b6382b5324228efcb226.deb
+Size: 264238
+MD5sum: 52d2986bf9e7bc51b71ad4d7b819b14c
+SHA1: fe9c98dbf7a90458df9e3b45722ab949efc05de1
+SHA256: 17634c76019c1f59b04db22e4133fed6eaf3077b5e75b6382b5324228efcb226
+SHA512: 663165bce02f710d5c970a6fdf5afa7641f703fcdcb6e09f4d09517b1c0f88536e2e48697b3b58351de44d046086386f9fffc961d7e158073f4f0f2820f9832d
+Description: cool！
+Name: CopylogX
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.copylogx
+Architecture: iphoneos-arm64e
+Version: 1.2-3
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 1732
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: debs/iphoneos-arm64e/com.wkk.copylogx_1.2-3_iphoneos-arm64e_a065e673bc600f07837af2dd7175c37ee5fbe0235fe89e80b9e735b647ff6ac5.deb
+Size: 260812
+MD5sum: d62b5cb341bbea00671dcaa88e787552
+SHA1: afbe3e4bfeb4f51b2d7b47744b0f14c9ff78b292
+SHA256: a065e673bc600f07837af2dd7175c37ee5fbe0235fe89e80b9e735b647ff6ac5
+SHA512: 82ad9e9d48ae688e6e846594f0b81fce89a7f1bc0aecd9d5292fb712d1449e882d127c3b000fa73332dd7acf077ec667fd22d860a7bb245d695f3cd99c2afb2a
+Description: cool！
+Name: CopylogX
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
@@ -21065,6 +21119,42 @@ Name: 键盘小猫
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
+Package: com.wkk.keyboardx
+Architecture: iphoneos-arm64
+Version: 1.2-2end
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 604
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/iphoneos-arm64/com.wkk.keyboardx_1.2-2end_iphoneos-arm64_d5b97e164a5ae05ade5c67701cff6075af7cd743bc3b3891ffee5fdaf7c09d31.deb
+Size: 76372
+MD5sum: a65a758180f0a69a4ffb194af4ecf241
+SHA1: 70dbbc64a2106eb684eefd5245180fd37dbed54c
+SHA256: d5b97e164a5ae05ade5c67701cff6075af7cd743bc3b3891ffee5fdaf7c09d31
+SHA512: 1f2041b6cb887a68cd203cf379382ba6f24643be5cde87b4d41c0651f7724aa0cdd84673f579aae636efe28c3676e8fdd1fddd5c754f7cc7754c8477a3ed9200
+Description: 键盘调整。
+Name: KeyboardX
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.keyboardx
+Architecture: iphoneos-arm64e
+Version: 1.2-2end
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 568
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/iphoneos-arm64e/com.wkk.keyboardx_1.2-2end_iphoneos-arm64e_2ef078ed6d92acb042be635bc4716674354dfd9587992722594228c82f252117.deb
+Size: 74690
+MD5sum: b7c8d55361ef678c9d35ef23fb889293
+SHA1: 0b18b3affd9131557b7fb8f150cea0a044bf8b17
+SHA256: 2ef078ed6d92acb042be635bc4716674354dfd9587992722594228c82f252117
+SHA512: f26f6c0fe6670cc8352dbb29012f9914e1fa838e87a2d370e212f3e3fa9417709987a2844b3035436e26af0958c2847bb9cf655a03d2baad44cddcc45c56e9fb
+Description: 键盘调整。
+Name: KeyboardX
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
 Package: com.wkk.keyboardx111
 Architecture: iphoneos-arm64
 Version: 1.0-4
@@ -23142,6 +23232,42 @@ Author: Nightwind
 Name: OneSettings
 Sponsor: wkk
 icon: https://sini921.github.io/repo/sileodepiction/icon/onesett.png
+
+Package: com.wkk.onestepx
+Architecture: iphoneos-arm64
+Version: 1.2-3
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 968
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64/com.wkk.onestepx_1.2-3_iphoneos-arm64_c4dd24a83292fb1166571773c7868c01d06112d8c5d5136d5a605e9763420172.deb
+Size: 159264
+MD5sum: 1b9a184d53b92245ade89c5dc70732e6
+SHA1: 9557b8598b8a353997e75bb4f3c8e5f70bcbc657
+SHA256: c4dd24a83292fb1166571773c7868c01d06112d8c5d5136d5a605e9763420172
+SHA512: 22f5f5c4669ce2bc04967195858facd0b758bff3e0254d2627d82e31a7b2c24535df66db5269dee2c1b2b963ad18ea282a1013cb93085eb3ae4b8681f32a7716
+Description: cool
+Name: OneStepX
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.onestepx
+Architecture: iphoneos-arm64e
+Version: 1.2-3
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 968
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/iphoneos-arm64e/com.wkk.onestepx_1.2-3_iphoneos-arm64e_1cdbc569f31140743a7d942cf625454085a08d778d12ab2ddbc3441901c8ab9c.deb
+Size: 156888
+MD5sum: aee916f27bbe960e5cf15f6a968c0025
+SHA1: bbcb95d3dcf8441e06a8f4f4a70e6314374415ad
+SHA256: 1cdbc569f31140743a7d942cf625454085a08d778d12ab2ddbc3441901c8ab9c
+SHA512: a5fdcf4d21ae65be4569ea0d494189e22830a2c6a618308cfbc8f93bb15acb39e81ca91e75db80f43a54417e4d883f9a3136c6bf49c56d85167b5cdccaaaf5d4
+Description: cool
+Name: OneStepX
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
 Package: com.wkk.onestepx111
 Architecture: iphoneos-arm64
@@ -26232,6 +26358,44 @@ Description: 用这款传奇的插件重塑你的原生键盘，自带我的预�
 Author: MiRO <tweaks_support@miro92.com>
 Name: SwipeExtenderX
 Icon: https://img.chariz.cloud/icon/swipeextenderx/icon@3x.png
+
+Package: com.wkk.systembox
+Architecture: iphoneos-arm64
+Version: 1.5-8end
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 2792
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.wkk.clockglass
+Filename: debs/iphoneos-arm64/com.wkk.systembox_1.5-8end_iphoneos-arm64_a96100c23e8a144eba875bee0a99f9c702616d180e1d3325dbd351adb78cec91.deb
+Size: 636580
+MD5sum: b4ce46d3efc874b585be96b8f14371d0
+SHA1: 51b8fa84af50501b4a0bc45539b6a7abdc55a6f9
+SHA256: a96100c23e8a144eba875bee0a99f9c702616d180e1d3325dbd351adb78cec91
+SHA512: d10db1491dec784f93ce660747929b3efee231c1accd7b32ff3daa4c3ad48f9ca4ea74ecc0f6122324ee6568a97a9ca82ae2d01728e993e373a532675df2eb4a
+Description: cool
+Name: SystemX
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.systembox
+Architecture: iphoneos-arm64e
+Version: 1.5-8end
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 2792
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.wkk.clockglass
+Filename: debs/iphoneos-arm64e/com.wkk.systembox_1.5-8end_iphoneos-arm64e_9c5f883b2a93e624bb6be93b1b80a58b1c1f33b20d376c653f93412215e5a6b8.deb
+Size: 630968
+MD5sum: 4cbac8f77e8f110205314356e982a38c
+SHA1: cde9ea566369287c4b218a317939e1500c7a3696
+SHA256: 9c5f883b2a93e624bb6be93b1b80a58b1c1f33b20d376c653f93412215e5a6b8
+SHA512: 55a599058cabbf392d542d4a4599c3320f394db42f3de60c3376bee3b4c05677135713e9ae1b01707560a0be9981f22e84bc4bed11e03870feca1531ac588caa
+Description: cool
+Name: SystemX
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
 Package: com.wkk.systemx111
 Architecture: iphoneos-arm64
