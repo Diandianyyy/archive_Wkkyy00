@@ -26367,6 +26367,25 @@ Maintainer: wkk
 Installed-Size: 2792
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.wkk.clockglass
+Filename: debs/iphoneos-arm64/com.wkk.systembox_1.5-8end_iphoneos-arm64_94b8bbdb8599dadd6e3cbb0bbca58092ac1aaed33993ac6fdd4c0139c2570b6e.deb
+Size: 596708
+MD5sum: f2bace1bebc75ba724e55d5c004c97bd
+SHA1: 6febd927f3fba89b1cabaab13cad0fc7dcc8d687
+SHA256: 94b8bbdb8599dadd6e3cbb0bbca58092ac1aaed33993ac6fdd4c0139c2570b6e
+SHA512: 85e9840d9f01457542a461fca3558e721e5099a7b90c8ffd6ed59aef1334805eb099a975045386be149bbfb48f00cef2668e0e2446f99bcd6b79172c0c3fea0e
+Description: 系统军刀不支持15系统。
+Name: SystemX
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.systembox
+Architecture: iphoneos-arm64
+Version: 1.5-8end
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 2792
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.wkk.clockglass
 Filename: debs/iphoneos-arm64/com.wkk.systembox_1.5-8end_iphoneos-arm64_a96100c23e8a144eba875bee0a99f9c702616d180e1d3325dbd351adb78cec91.deb
 Size: 636580
 MD5sum: b4ce46d3efc874b585be96b8f14371d0
@@ -26374,6 +26393,25 @@ SHA1: 51b8fa84af50501b4a0bc45539b6a7abdc55a6f9
 SHA256: a96100c23e8a144eba875bee0a99f9c702616d180e1d3325dbd351adb78cec91
 SHA512: d10db1491dec784f93ce660747929b3efee231c1accd7b32ff3daa4c3ad48f9ca4ea74ecc0f6122324ee6568a97a9ca82ae2d01728e993e373a532675df2eb4a
 Description: cool
+Name: SystemX
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.systembox
+Architecture: iphoneos-arm64e
+Version: 1.5-8end
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 2792
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.wkk.clockglass
+Filename: debs/iphoneos-arm64e/com.wkk.systembox_1.5-8end_iphoneos-arm64e_13a1052b26b2cee2ae4f2c2d76e2ee86a6dcf5095bd6b242e6087a791bbd055a.deb
+Size: 590900
+MD5sum: ad6ad0008ec904674c6fdd0d41d91a23
+SHA1: 67ca39b87a7fa5415636cb7754eca19bc47d6a0f
+SHA256: 13a1052b26b2cee2ae4f2c2d76e2ee86a6dcf5095bd6b242e6087a791bbd055a
+SHA512: ea1017a41d82c8f498a186a7d1f8ff05b5a074259d9b266af85047e96821daae9143564b16a228c6b3619a67280c33c02438475b44827f0c9aedb33fc6be972a
+Description: 系统军刀不支持15系统。
 Name: SystemX
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
