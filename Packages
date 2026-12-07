@@ -21102,6 +21102,24 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
 Package: com.wkk.keyboardcatx
+Architecture: iphoneos-arm64
+Version: 1.0-5
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 960
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64/com.wkk.keyboardcatx_1.0-5_iphoneos-arm64_28e9040805d9fbf170b397675a0f904a33d9a241d07d2f096d1c5fdf5fc7812d.deb
+Size: 182166
+MD5sum: b3c7258239133f4bb3cd6a57b8c3e937
+SHA1: 9d9cfbc017de3311bb63afba6a509611bbe7e352
+SHA256: 28e9040805d9fbf170b397675a0f904a33d9a241d07d2f096d1c5fdf5fc7812d
+SHA512: beba445c5936fe362b39f7bc7cb759b7aecbb0adfc532e9fe96de265c5920af682cb57fef66f5b42fbfbdd3e8a61b70469b7dfa47bcb08259022b7e874f36be0
+Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
+Name: 键盘小猫
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.keyboardcatx
 Architecture: iphoneos-arm64e
 Version: 1.0-4
 Section: Tweaks
@@ -21115,6 +21133,24 @@ SHA1: 433dc5307298557377a84143ae420f32b85d4d34
 SHA256: 51966e727ca7125564d7e880b3e70a6706cfa9e71fc9fcd8ae2f353659b7a64e
 SHA512: 3c2c54c6461c70ec4af855ecbdfbbd6b88f0a70941a41aecd4136a743a0f73f66828da155910d58cd5bed157604b0135a15c83633cd381c126f5042be95a37cf
 Description: cool
+Name: 键盘小猫
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.keyboardcatx
+Architecture: iphoneos-arm64e
+Version: 1.0-5
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 960
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: debs/iphoneos-arm64e/com.wkk.keyboardcatx_1.0-5_iphoneos-arm64e_6fa50950647a0803bb95fe43a4328aa29414704449230724e7c9ca5d5c6c8898.deb
+Size: 179984
+MD5sum: 7a9e61ec2a6b709d8b6e41ea61cf0b9a
+SHA1: 4d740cf116a1bb446760140772e6a0b4422cba06
+SHA256: 6fa50950647a0803bb95fe43a4328aa29414704449230724e7c9ca5d5c6c8898
+SHA512: e66732d140f78cd149a3c2dde42b9e6c1b2fe1722fe9377ee8ec40b7494d28d36cbffc91d30480398f8de7f2cd64b49340c291c098726261c8a089e6014468a7
+Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
 Name: 键盘小猫
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
