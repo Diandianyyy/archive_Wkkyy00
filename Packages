@@ -29466,6 +29466,24 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
 
 Package: com.wkk.wechatx
+Architecture: iphoneos-arm64
+Version: 2.7-0
+Section: 微信插件
+Maintainer: wkk
+Installed-Size: 10432
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/iphoneos-arm64/com.wkk.wechatx_2.7-0_iphoneos-arm64_cd1dace0c2e882db6b65845874e0a65b555c5a101addadb353854129965abe5e.deb
+Size: 3569448
+MD5sum: 78a08f80d120a7e28213b125db0ac4f7
+SHA1: 1171220e5140bb93515b68403e89f357ad5b9716
+SHA256: cd1dace0c2e882db6b65845874e0a65b555c5a101addadb353854129965abe5e
+SHA512: f05dad796f4a2b71461e29dd029e1d8070dc43a3f89c6228ee6c66c8678de03f86d765c08707cc7b1d584ef2071dff7f02381dd52c823b0386ec5b4196f4cb5f
+Description: 一个新生代的插件，主打自由定义与实用为主，更多功能由群友集思广益，功能180+，自定义程度拉满的WeChat 插件，实用功能直接拉满占比百分之95，任何功能都可以提/定制皆可，单独授权50，进付费群依然可用。如果你想实现自己想要的功能，有更好的想法，欢迎来我的付费群玩。wx号：chn137
+Name: WeChatX
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
+
+Package: com.wkk.wechatx
 Architecture: iphoneos-arm64e
 Version: 1.7-0
 Section: 微信插件
@@ -30666,6 +30684,24 @@ MD5sum: 93043abcb446e879245e1092ecfd4839
 SHA1: 1fd77a8d0f1da908781581e02f00b55c3f275609
 SHA256: 3d05027f57debacbb4684302c941aa2b4c785dc45d3a8ee8501be584ac3c647b
 SHA512: c812ab9e223e1811a4b6908e1b8e773f332a3efe7126edfcb598968c6490e8f0981bd1e7e8fcbc291fc0d37af887a36c56a9fcf2f533299bd0f57582af1b92f4
+Description: 一个新生代的插件，主打自由定义与实用为主，更多功能由群友集思广益，功能180+，自定义程度拉满的WeChat 插件，实用功能直接拉满占比百分之95，任何功能都可以提/定制皆可，单独授权50，进付费群依然可用。如果你想实现自己想要的功能，有更好的想法，欢迎来我的付费群玩。wx号：chn137
+Name: WeChatX
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
+
+Package: com.wkk.wechatx
+Architecture: iphoneos-arm64e
+Version: 2.7-0
+Section: 微信插件
+Maintainer: wkk
+Installed-Size: 10644
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/iphoneos-arm64e/com.wkk.wechatx_2.7-0_iphoneos-arm64e_70152bbffb259163bc12e287d69d92a750438cf0a602d8ec8bb44dac13b5fc07.deb
+Size: 3589380
+MD5sum: a8817a59a9e5585b5069aac00fbf4083
+SHA1: 442baded1e4f28414079c8dd4772c6de12c1f08f
+SHA256: 70152bbffb259163bc12e287d69d92a750438cf0a602d8ec8bb44dac13b5fc07
+SHA512: 9be61159ec1a73faa2e5ee74bb77b61453a22f6056db22d7ee77bd5a7862d3f9da83870a2bbc61845c0c1a991fe72382cbe59feacd0d810f554992b25752223e
 Description: 一个新生代的插件，主打自由定义与实用为主，更多功能由群友集思广益，功能180+，自定义程度拉满的WeChat 插件，实用功能直接拉满占比百分之95，任何功能都可以提/定制皆可，单独授权50，进付费群依然可用。如果你想实现自己想要的功能，有更好的想法，欢迎来我的付费群玩。wx号：chn137
 Name: WeChatX
 Author: wkk
