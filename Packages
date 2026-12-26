@@ -29538,6 +29538,24 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
 
 Package: com.wkk.wechatx
+Architecture: iphoneos-arm64
+Version: 2.7-6
+Section: 微信插件
+Maintainer: wkk
+Installed-Size: 11052
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/iphoneos-arm64/com.wkk.wechatx_2.7-6_iphoneos-arm64_f8b99e2a58621a379f010907242d60dc7e1f8feb8d30c5287d759e822b7791ec.deb
+Size: 3712168
+MD5sum: 2733303aaac8463a1dba28d6b6be83db
+SHA1: 332afc072da26d1550a65cddd20f44b741549d6f
+SHA256: f8b99e2a58621a379f010907242d60dc7e1f8feb8d30c5287d759e822b7791ec
+SHA512: adbe12f58d874c6cb2110f118c21eac1a2ea5f099f536c51a9c6afee2af6e5e93d5100a0b4541cf58b315f38c6ba6c0c34472608f3cd3dc3453a769d8d0a10b2
+Description: 一款主打实用的微信插件。功能200+
+Name: WeChatX
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
+
+Package: com.wkk.wechatx
 Architecture: iphoneos-arm64e
 Version: 1.7-0
 Section: 微信插件
@@ -30811,6 +30829,24 @@ SHA1: 05bee2d43141b4111d8a49f3076b29dec09321d1
 SHA256: 7fb15576189814ba2a8b2d33664747ba2cbd02c0a7d53477980855784a15dc3a
 SHA512: 3e90034bf131e32466b518e6bc6dc833bcb4606a2f26c8edfccfea97dcb1d214bf72163c0994ecd92f99522c3690b58e227b26f5c009abdc14d79a7866b9816b
 Description: 一个新生代的插件，主打自由定义与实用为主，更多功能由群友集思广益，功能180+，自定义程度拉满的WeChat 插件，实用功能直接拉满占比百分之95，任何功能都可以提/定制皆可，单独授权50，进付费群依然可用。如果你想实现自己想要的功能，有更好的想法，欢迎来我的付费群玩。wx号：chn137
+Name: WeChatX
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
+
+Package: com.wkk.wechatx
+Architecture: iphoneos-arm64e
+Version: 2.7-6
+Section: 微信插件
+Maintainer: wkk
+Installed-Size: 11280
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/iphoneos-arm64e/com.wkk.wechatx_2.7-6_iphoneos-arm64e_7c4f0b8dc60d3cafd2d820f074b679d66c9b49f7e72fa75caa6cd365282c189e.deb
+Size: 3734584
+MD5sum: f5fa5d091af23fa8c07cb9bb94504bf0
+SHA1: b86f419b3799e6e5f105bc6731ae768be5285849
+SHA256: 7c4f0b8dc60d3cafd2d820f074b679d66c9b49f7e72fa75caa6cd365282c189e
+SHA512: 203ed0315e2c832b0ed70245a83ed480c58858070339ddc8f13240c6e442e41bc181e1c5c58ef7900e9c63e4f24bb1dba995e31a1a790ee680b197805ea77a11
+Description: 一款主打实用的微信插件。功能200+
 Name: WeChatX
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
