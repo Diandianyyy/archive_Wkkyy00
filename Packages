@@ -18505,6 +18505,40 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/filzaswipeselect.png
 Name: FilzaSwipeSelect
 Author: korboy <korboybeats@gmail.com>
 
+Package: com.wkk.filzaurlfix
+Architecture: iphoneos-arm64
+Version: 1.0-1
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 168
+Filename: debs/iphoneos-arm64/com.wkk.filzaurlfix_1.0-1_iphoneos-arm64_2989bdfdb7ac0d121331c335072433023a6f93af60b5b7ac1c6d92cfdcc35ccc.deb
+Size: 7924
+MD5sum: 03272d4350601c904ee65ec984ab65fc
+SHA1: 7776bb3232d000dc49f11378d538259841a6205d
+SHA256: 2989bdfdb7ac0d121331c335072433023a6f93af60b5b7ac1c6d92cfdcc35ccc
+SHA512: 76b7462918d0c61487db5b39686924ef773b6f89fdbff000cce42d57ca246183401efb72d658ed8fcd9de89f383225b44e1e1695eeca793cc669d943258497d6
+Description: 修复新版 Filza5.0 缺失 filza URL Scheme 注册导致无法外部跳转的问题。（强调一遍，没有跳转问题的不要安装）
+Name: FilzaURLFix
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.filzaurlfix
+Architecture: iphoneos-arm64e
+Version: 1.0-1
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 168
+Filename: debs/iphoneos-arm64e/com.wkk.filzaurlfix_1.0-1_iphoneos-arm64e_66dae6fb50ca5bc8e2b04b6c468d858079246a2d866d9f9c0eb4e977e70a1e2e.deb
+Size: 7854
+MD5sum: bc7bb47e36a7d8a7d10c42b3bba7734a
+SHA1: a05162f21f409b75f85ea7a7d0309f2ed0d80b00
+SHA256: 66dae6fb50ca5bc8e2b04b6c468d858079246a2d866d9f9c0eb4e977e70a1e2e
+SHA512: 39d8b43ab8dfd0f76a04829e82f88d765c85ccc2de295a1b8c69f02dfb97270e6a4e458b6c4e8bdabd7b5ab388e93c7de631f7e38efaeff6e499f96c911a0e1c
+Description: 修复新版 Filza5.0 缺失 filza URL Scheme 注册导致无法外部跳转的问题。（强调一遍，没有跳转问题的不要安装）
+Name: FilzaURLFix
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
 Package: com.wkk.flex
 Architecture: iphoneos-arm64
 Version: 1.0-1
